@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inputseal"
+version = "1.0.0"
+description = "Prove a game session was played by a human, not a script — deterministic input-timing statistics: interval entropy, regularity and burst analysis. Single-file Python, stdlib only, no LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "ai-agents", "anti-bot", "input-timing", "entropy", "verification", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/inputseal"
+Repository = "https://github.com/jawaadalah/inputseal"
+
+[project.scripts]
+inputseal = "inputseal:main"
+
+[tool.setuptools]
+py-modules = ["inputseal", "selftest"]
